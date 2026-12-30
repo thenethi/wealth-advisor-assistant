@@ -1,0 +1,255 @@
+{
+  "run_id": "ccd699e25144",
+  "client_id": "C001",
+  "client_name": "Maya Collins",
+  "currency": "USD",
+  "as_of": "2025-06-30",
+  "generated_at": "2026-12-30T15:52:01.008088Z",
+  "status": "pending_review",
+  "summary": "8 finding(s), 3 high priority. Most important: Large transfer of 48,000.00 USD sent.",
+  "summary_source": "template",
+  "crm_source": "live",
+  "metrics": {
+    "total_value": 480000.0,
+    "allocation_pct": {
+      "bond": 12.5,
+      "cash": 10.4,
+      "equity": 77.1
+    },
+    "avg_monthly_income": 12000.0,
+    "avg_monthly_spending": 4571.6,
+    "months_of_cash": 10.9
+  },
+  "findings": [
+    {
+      "id": "large_unseen_transaction:C001-049",
+      "type": "large_unseen_transaction",
+      "severity": "high",
+      "title": "Large transfer of 48,000.00 USD sent",
+      "detail": "'Wire to Northgate Holdings' on 2025-06-12 equals 10.0% of the portfolio and is the first of its kind.",
+      "evidence": {
+        "transaction_id": "C001-049",
+        "amount": -48000.0,
+        "portfolio_pct": 10.0,
+        "compared_with": 0
+      },
+      "first_seen": null
+    },
+    {
+      "id": "unusual_amount:C001-050",
+      "type": "unusual_amount",
+      "severity": "high",
+      "title": "Unusual dining transaction of 940.00 USD",
+      "detail": "'Harbour Club' on 2025-06-17 is 10.9x the typical 86.44 USD for this category.",
+      "evidence": {
+        "transaction_id": "C001-050",
+        "amount": -940.0,
+        "category_median": 86.44,
+        "robust_z": 68.0,
+        "compared_with": 12
+      },
+      "first_seen": null
+    },
+    {
+      "id": "concentration:TECHX",
+      "type": "concentration",
+      "severity": "high",
+      "title": "TECHX is 43.8% of the portfolio",
+      "detail": "The guideline maximum for one holding is 25%.",
+      "evidence": {
+        "symbol": "TECHX",
+        "portfolio_pct": 43.8
+      },
+      "first_seen": null
+    },
+    {
+      "id": "possible_duplicate:C001-053",
+      "type": "possible_duplicate",
+      "severity": "medium",
+      "title": "Possible duplicate payment of 89.99 USD",
+      "detail": "'StreamBox Annual' was charged on 2025-06-21 and 2025-06-21.",
+      "evidence": {
+        "transaction_ids": [
+          "C001-052",
+          "C001-053"
+        ],
+        "amount": -89.99
+      },
+      "first_seen": null
+    },
+    {
+      "id": "unfamiliar_country:C001-051",
+      "type": "unfamiliar_country",
+      "severity": "medium",
+      "title": "First transaction in PT",
+      "detail": "'Hotel Miramar' for 640.00 USD on 2025-06-18 is the client's first in PT.",
+      "evidence": {
+        "transaction_id": "C001-051",
+        "country": "PT",
+        "amount": -640.0
+      },
+      "first_seen": null
+    },
+    {
+      "id": "spending_trend:2025-06",
+      "type": "spending_trend",
+      "severity": "medium",
+      "title": "Spending rose 46% in 2025-06",
+      "detail": "Spending was 5,789.28 USD, against a typical 3,961.55 USD over the previous 3 months.",
+      "evidence": {
+        "month": "2025-06",
+        "spending": 5789.28,
+        "baseline": 3961.55,
+        "increase_pct": 46.1
+      },
+      "first_seen": null
+    },
+    {
+      "id": "allocation_drift:above",
+      "type": "allocation_drift",
+      "severity": "medium",
+      "title": "Growth assets are above the moderate range",
+      "detail": "Equities and alternatives make up 77.1% of the portfolio; the moderate range is 40-65%.",
+      "evidence": {
+        "growth_pct": 77.1,
+        "range_pct": [
+          40.0,
+          65.0
+        ],
+        "risk_profile": "moderate",
+        "drift_points": 12.1
+      },
+      "first_seen": null
+    },
+    {
+      "id": "stale_contact",
+      "type": "stale_contact",
+      "severity": "low",
+      "title": "No client contact for 238 days",
+      "detail": "The last recorded contact was on 2024-11-04.",
+      "evidence": {
+        "days_since_contact": 238
+      },
+      "first_seen": null
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "rec:large_unseen_transaction:C001-049",
+      "finding_id": "large_unseen_transaction:C001-049",
+      "priority": "high",
+      "action": "Confirm the purpose and counterparty of this transaction with the client before any further large transfers.",
+      "rationale": "Large transfer of 48,000.00 USD sent. 'Wire to Northgate Holdings' on 2025-06-12 equals 10.0% of the portfolio and is the first of its kind.",
+      "decision": "pending",
+      "original_action": null,
+      "reviewer_note": null,
+      "history_note": null
+    },
+    {
+      "id": "rec:unusual_amount:C001-050",
+      "finding_id": "unusual_amount:C001-050",
+      "priority": "high",
+      "action": "Confirm this transaction with the client.",
+      "rationale": "Unusual dining transaction of 940.00 USD. 'Harbour Club' on 2025-06-17 is 10.9x the typical 86.44 USD for this category.",
+      "decision": "pending",
+      "original_action": null,
+      "reviewer_note": null,
+      "history_note": null
+    },
+    {
+      "id": "rec:concentration:TECHX",
+      "finding_id": "concentration:TECHX",
+      "priority": "high",
+      "action": "Discuss reducing this position gradually, taking tax into account.",
+      "rationale": "TECHX is 43.8% of the portfolio. The guideline maximum for one holding is 25%.",
+      "decision": "pending",
+      "original_action": null,
+      "reviewer_note": null,
+      "history_note": null
+    },
+    {
+      "id": "rec:possible_duplicate:C001-053",
+      "finding_id": "possible_duplicate:C001-053",
+      "priority": "medium",
+      "action": "Ask the client whether both payments were intended, and dispute one if not.",
+      "rationale": "Possible duplicate payment of 89.99 USD. 'StreamBox Annual' was charged on 2025-06-21 and 2025-06-21.",
+      "decision": "not_required",
+      "original_action": null,
+      "reviewer_note": null,
+      "history_note": null
+    },
+    {
+      "id": "rec:unfamiliar_country:C001-051",
+      "finding_id": "unfamiliar_country:C001-051",
+      "priority": "medium",
+      "action": "Check that the client recognises this transaction.",
+      "rationale": "First transaction in PT. 'Hotel Miramar' for 640.00 USD on 2025-06-18 is the client's first in PT.",
+      "decision": "not_required",
+      "original_action": null,
+      "reviewer_note": null,
+      "history_note": null
+    },
+    {
+      "id": "rec:spending_trend:2025-06",
+      "finding_id": "spending_trend:2025-06",
+      "priority": "medium",
+      "action": "Ask the client whether the higher spending is temporary, and update the financial plan if not.",
+      "rationale": "Spending rose 46% in 2025-06. Spending was 5,789.28 USD, against a typical 3,961.55 USD over the previous 3 months.",
+      "decision": "not_required",
+      "original_action": null,
+      "reviewer_note": null,
+      "history_note": null
+    },
+    {
+      "id": "rec:allocation_drift:above",
+      "finding_id": "allocation_drift:above",
+      "priority": "medium",
+      "action": "Discuss rebalancing towards the range for the client's risk profile, or reassess the profile if circumstances have changed.",
+      "rationale": "Growth assets are above the moderate range. Equities and alternatives make up 77.1% of the portfolio; the moderate range is 40-65%.",
+      "decision": "not_required",
+      "original_action": null,
+      "reviewer_note": null,
+      "history_note": null
+    },
+    {
+      "id": "rec:stale_contact",
+      "finding_id": "stale_contact",
+      "priority": "low",
+      "action": "Schedule a check-in with the client.",
+      "rationale": "No client contact for 238 days. The last recorded contact was on 2024-11-04.",
+      "decision": "not_required",
+      "original_action": null,
+      "reviewer_note": null,
+      "history_note": null
+    }
+  ],
+  "skipped_checks": [],
+  "data_issues": [],
+  "warnings": [],
+  "steps": [
+    {
+      "step": "fetch",
+      "reason": "client data not loaded",
+      "ok": true,
+      "duration_ms": 13.8
+    },
+    {
+      "step": "analyze",
+      "reason": "data loaded but not analysed",
+      "ok": true,
+      "duration_ms": 2.0
+    },
+    {
+      "step": "advise",
+      "reason": "analysis has no recommendations yet",
+      "ok": true,
+      "duration_ms": 0.4
+    },
+    {
+      "step": "review",
+      "reason": "3 high-priority recommendation(s) need a decision",
+      "ok": true,
+      "duration_ms": 0.3
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "run_id": "c045ec733f11",
+  "client_id": "C003",
+  "client_name": "Priya Raman",
+  "currency": "USD",
+  "as_of": "2025-06-30",
+  "generated_at": "2026-12-30T15:52:01.651925Z",
+  "status": "completed_with_warnings",
+  "summary": "No issues found by the checks that ran. 5 check(s) could not run.",
+  "summary_source": "template",
+  "crm_source": "unavailable",
+  "metrics": {
+    "total_value": 60000.0,
+    "allocation_pct": {
+      "bond": 100.0
+    },
+    "avg_monthly_income": 7000.0,
+    "avg_monthly_spending": 2670.61,
+    "months_of_cash": null
+  },
+  "findings": [],
+  "recommendations": [],
+  "skipped_checks": [
+    {
+      "check": "unfamiliar_countries",
+      "reason": "Home country is unknown"
+    },
+    {
+      "check": "allocation",
+      "reason": "Some holdings could not be read, so totals are unreliable"
+    },
+    {
+      "check": "concentration",
+      "reason": "Some holdings could not be read, so totals are unreliable"
+    },
+    {
+      "check": "liquidity",
+      "reason": "Some holdings could not be read, so totals are unreliable"
+    },
+    {
+      "check": "client_contact",
+      "reason": "Last contact date is unknown"
+    }
+  ],
+  "data_issues": [
+    {
+      "field": "holdings[1]",
+      "message": "Skipped: value: Input should be greater than or equal to 0"
+    },
+    {
+      "field": "transactions[4]",
+      "message": "Skipped: amount: Input should be a valid number, unable to parse string as a number"
+    },
+    {
+      "field": "transactions[9]",
+      "message": "Skipped: date: Field required"
+    },
+    {
+      "field": "transactions",
+      "message": "Ignored repeated transaction id C003-001"
+    },
+    {
+      "field": "transactions",
+      "message": "Ignored 1 dated after 2025-06-30"
+    }
+  ],
+  "warnings": [
+    "CRM data unavailable (No CRM profile for client C003); some checks skipped."
+  ],
+  "steps": [
+    {
+      "step": "fetch",
+      "reason": "client data not loaded",
+      "ok": true,
+      "duration_ms": 1.8
+    },
+    {
+      "step": "analyze",
+      "reason": "data loaded but not analysed",
+      "ok": true,
+      "duration_ms": 2.0
+    },
+    {
+      "step": "advise",
+      "reason": "analysis has no recommendations yet",
+      "ok": true,
+      "duration_ms": 0.4
+    }
+  ]
+}

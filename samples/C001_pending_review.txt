@@ -1,0 +1,33 @@
+Maya Collins (C001)
+Status: pending_review   CRM: live   Run: ccd699e25144
+
+8 finding(s), 3 high priority. Most important: Large transfer of 48,000.00 USD sent.
+
+Portfolio: 480,000.00 USD
+Allocation: bond 12.5%, cash 10.4%, equity 77.1%
+
+Recommendations
+  [HIGH] Large transfer of 48,000.00 USD sent. 'Wire to Northgate Holdings' on 2025-06-12 equals 10.0% of the portfolio and is the first of its kind.
+      Action: Confirm the purpose and counterparty of this transaction with the client before any further large transfers.
+      Review: pending
+  [HIGH] Unusual dining transaction of 940.00 USD. 'Harbour Club' on 2025-06-17 is 10.9x the typical 86.44 USD for this category.
+      Action: Confirm this transaction with the client.
+      Review: pending
+  [HIGH] TECHX is 43.8% of the portfolio. The guideline maximum for one holding is 25%.
+      Action: Discuss reducing this position gradually, taking tax into account.
+      Review: pending
+  [MEDIUM] Possible duplicate payment of 89.99 USD. 'StreamBox Annual' was charged on 2025-06-21 and 2025-06-21.
+      Action: Ask the client whether both payments were intended, and dispute one if not.
+      Review: not required
+  [MEDIUM] First transaction in PT. 'Hotel Miramar' for 640.00 USD on 2025-06-18 is the client's first in PT.
+      Action: Check that the client recognises this transaction.
+      Review: not required
+  [MEDIUM] Spending rose 46% in 2025-06. Spending was 5,789.28 USD, against a typical 3,961.55 USD over the previous 3 months.
+      Action: Ask the client whether the higher spending is temporary, and update the financial plan if not.
+      Review: not required
+  [MEDIUM] Growth assets are above the moderate range. Equities and alternatives make up 77.1% of the portfolio; the moderate range is 40-65%.
+      Action: Discuss rebalancing towards the range for the client's risk profile, or reassess the profile if circumstances have changed.
+      Review: not required
+  [LOW] No client contact for 238 days. The last recorded contact was on 2024-11-04.
+      Action: Schedule a check-in with the client.
+      Review: not required

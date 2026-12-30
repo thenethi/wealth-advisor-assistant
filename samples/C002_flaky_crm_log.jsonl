@@ -1,0 +1,11 @@
+{"ts": "2026-12-30T15:52:03.975308+00:00", "level": "INFO", "run_id": "32bc402f080c", "logger": "wealth_advisor.orchestrator", "event": "run_started", "client_id": "C002"}
+{"ts": "2026-12-30T15:52:03.975676+00:00", "level": "INFO", "run_id": "32bc402f080c", "logger": "wealth_advisor.orchestrator", "event": "routed", "step": "fetch", "reason": "client data not loaded"}
+{"ts": "2026-12-30T15:52:03.977845+00:00", "level": "INFO", "run_id": "32bc402f080c", "logger": "wealth_advisor.tools", "event": "tool_ok", "tool": "load_client_data", "attempts": 1, "duration_ms": 1.9}
+{"ts": "2026-12-30T15:52:03.978071+00:00", "level": "WARNING", "run_id": "32bc402f080c", "logger": "wealth_advisor.tools", "event": "tool_retry", "tool": "fetch_crm_profile", "attempt": 1, "delay_s": 0.2, "error": "CRM request timed out"}
+{"ts": "2026-12-30T15:52:04.178610+00:00", "level": "WARNING", "run_id": "32bc402f080c", "logger": "wealth_advisor.tools", "event": "tool_retry", "tool": "fetch_crm_profile", "attempt": 2, "delay_s": 0.4, "error": "CRM request timed out"}
+{"ts": "2026-12-30T15:52:04.579399+00:00", "level": "INFO", "run_id": "32bc402f080c", "logger": "wealth_advisor.tools", "event": "tool_ok", "tool": "fetch_crm_profile", "attempts": 3, "duration_ms": 0.3}
+{"ts": "2026-12-30T15:52:04.588215+00:00", "level": "INFO", "run_id": "32bc402f080c", "logger": "wealth_advisor.orchestrator", "event": "routed", "step": "analyze", "reason": "data loaded but not analysed"}
+{"ts": "2026-12-30T15:52:04.589438+00:00", "level": "INFO", "run_id": "32bc402f080c", "logger": "wealth_advisor.tools", "event": "tool_ok", "tool": "analyze_finances", "attempts": 1, "duration_ms": 1.0}
+{"ts": "2026-12-30T15:52:04.590405+00:00", "level": "INFO", "run_id": "32bc402f080c", "logger": "wealth_advisor.orchestrator", "event": "routed", "step": "advise", "reason": "analysis has no recommendations yet"}
+{"ts": "2026-12-30T15:52:04.590916+00:00", "level": "INFO", "run_id": "32bc402f080c", "logger": "wealth_advisor.orchestrator", "event": "routed", "step": "done", "reason": "nothing left to do"}
+{"ts": "2026-12-30T15:52:04.594225+00:00", "level": "INFO", "run_id": "32bc402f080c", "logger": "wealth_advisor.orchestrator", "event": "run_finished", "status": "completed", "findings": 0, "warnings": 0}
