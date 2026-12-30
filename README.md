@@ -182,3 +182,8 @@ tests/                 Unit and end-to-end tests
 - [Architecture](docs/architecture.md): routing, tools, memory and failure behaviour
 - [Anomaly detection](docs/anomaly-detection.md): every check, threshold and known limit
 - [Extending](docs/extending.md): add a CRM, check, tool or agent
+
+## Acknowledgements
+
+I built this project with help from [Claude Code](https://claude.com/claude-code), an AI coding
+assistant.
