@@ -1,0 +1,1735 @@
+{
+  "clients": [
+    {
+      "client_id": "C001",
+      "name": "Maya Collins",
+      "currency": "USD",
+      "as_of": "2025-06-30",
+      "holdings": [
+        {
+          "symbol": "TECHX",
+          "asset_class": "equity",
+          "value": 210000
+        },
+        {
+          "symbol": "GLOBAL-EQ",
+          "asset_class": "equity",
+          "value": 160000,
+          "diversified": true
+        },
+        {
+          "symbol": "BOND-AGG",
+          "asset_class": "bond",
+          "value": 60000,
+          "diversified": true
+        },
+        {
+          "symbol": "CASH",
+          "asset_class": "cash",
+          "value": 50000
+        }
+      ],
+      "transactions": [
+        {
+          "id": "C001-001",
+          "date": "2025-01-01",
+          "amount": 12000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C001-002",
+          "date": "2025-01-02",
+          "amount": -3200,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C001-003",
+          "date": "2025-01-04",
+          "amount": -158.37,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-004",
+          "date": "2025-01-11",
+          "amount": -121.5,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-005",
+          "date": "2025-01-18",
+          "amount": -136.5,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-006",
+          "date": "2025-01-25",
+          "amount": -133.39,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-007",
+          "date": "2025-01-11",
+          "amount": -96.82,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C001-008",
+          "date": "2025-01-21",
+          "amount": -93.83,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C001-009",
+          "date": "2025-02-01",
+          "amount": 12000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C001-010",
+          "date": "2025-02-02",
+          "amount": -3200,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C001-011",
+          "date": "2025-02-04",
+          "amount": -173.53,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-012",
+          "date": "2025-02-11",
+          "amount": -125.22,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-013",
+          "date": "2025-02-18",
+          "amount": -145.32,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-014",
+          "date": "2025-02-25",
+          "amount": -121.79,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-015",
+          "date": "2025-02-11",
+          "amount": -70.93,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C001-016",
+          "date": "2025-02-21",
+          "amount": -85.27,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C001-017",
+          "date": "2025-03-01",
+          "amount": 12000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C001-018",
+          "date": "2025-03-02",
+          "amount": -3200,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C001-019",
+          "date": "2025-03-04",
+          "amount": -121.59,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-020",
+          "date": "2025-03-11",
+          "amount": -131.93,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-021",
+          "date": "2025-03-18",
+          "amount": -158.99,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-022",
+          "date": "2025-03-25",
+          "amount": -152.7,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-023",
+          "date": "2025-03-11",
+          "amount": -71.02,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C001-024",
+          "date": "2025-03-21",
+          "amount": -89.46,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C001-025",
+          "date": "2025-04-01",
+          "amount": 12000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C001-026",
+          "date": "2025-04-02",
+          "amount": -3200,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C001-027",
+          "date": "2025-04-04",
+          "amount": -168.57,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-028",
+          "date": "2025-04-11",
+          "amount": -120.39,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-029",
+          "date": "2025-04-18",
+          "amount": -168.35,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-030",
+          "date": "2025-04-25",
+          "amount": -161.89,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-031",
+          "date": "2025-04-11",
+          "amount": -77.01,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C001-032",
+          "date": "2025-04-21",
+          "amount": -67.77,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C001-033",
+          "date": "2025-05-01",
+          "amount": 12000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C001-034",
+          "date": "2025-05-02",
+          "amount": -3200,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C001-035",
+          "date": "2025-05-04",
+          "amount": -177.43,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-036",
+          "date": "2025-05-11",
+          "amount": -140.2,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-037",
+          "date": "2025-05-18",
+          "amount": -125.56,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-038",
+          "date": "2025-05-25",
+          "amount": -125.8,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-039",
+          "date": "2025-05-11",
+          "amount": -102.37,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C001-040",
+          "date": "2025-05-21",
+          "amount": -90.19,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C001-041",
+          "date": "2025-06-01",
+          "amount": 12000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C001-042",
+          "date": "2025-06-02",
+          "amount": -3200,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C001-043",
+          "date": "2025-06-04",
+          "amount": -168.43,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-044",
+          "date": "2025-06-11",
+          "amount": -163.78,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-045",
+          "date": "2025-06-18",
+          "amount": -152.17,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-046",
+          "date": "2025-06-25",
+          "amount": -178.39,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C001-047",
+          "date": "2025-06-11",
+          "amount": -78.93,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C001-048",
+          "date": "2025-06-21",
+          "amount": -87.6,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C001-049",
+          "date": "2025-06-12",
+          "amount": -48000,
+          "category": "transfer",
+          "description": "Wire to Northgate Holdings",
+          "country": "US"
+        },
+        {
+          "id": "C001-050",
+          "date": "2025-06-17",
+          "amount": -940,
+          "category": "dining",
+          "description": "Harbour Club",
+          "country": "US"
+        },
+        {
+          "id": "C001-051",
+          "date": "2025-06-18",
+          "amount": -640,
+          "category": "travel",
+          "description": "Hotel Miramar",
+          "country": "PT"
+        },
+        {
+          "id": "C001-052",
+          "date": "2025-06-21",
+          "amount": -89.99,
+          "category": "subscriptions",
+          "description": "StreamBox Annual",
+          "country": "US"
+        },
+        {
+          "id": "C001-053",
+          "date": "2025-06-21",
+          "amount": -89.99,
+          "category": "subscriptions",
+          "description": "StreamBox Annual",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "client_id": "C002",
+      "name": "Daniel Osei",
+      "currency": "USD",
+      "as_of": "2025-06-30",
+      "holdings": [
+        {
+          "symbol": "US-EQ",
+          "asset_class": "equity",
+          "value": 90000,
+          "diversified": true
+        },
+        {
+          "symbol": "GLOBAL-EQ",
+          "asset_class": "equity",
+          "value": 80000,
+          "diversified": true
+        },
+        {
+          "symbol": "BOND-AGG",
+          "asset_class": "bond",
+          "value": 70000,
+          "diversified": true
+        },
+        {
+          "symbol": "BOND-GOV",
+          "asset_class": "bond",
+          "value": 50000,
+          "diversified": true
+        },
+        {
+          "symbol": "CASH",
+          "asset_class": "cash",
+          "value": 40000
+        }
+      ],
+      "transactions": [
+        {
+          "id": "C002-001",
+          "date": "2025-01-01",
+          "amount": 9000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C002-002",
+          "date": "2025-01-02",
+          "amount": -2400,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C002-003",
+          "date": "2025-01-04",
+          "amount": -169.76,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-004",
+          "date": "2025-01-11",
+          "amount": -157.11,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-005",
+          "date": "2025-01-18",
+          "amount": -171.7,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-006",
+          "date": "2025-01-25",
+          "amount": -154.64,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-007",
+          "date": "2025-01-11",
+          "amount": -95.23,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C002-008",
+          "date": "2025-01-21",
+          "amount": -62.29,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C002-009",
+          "date": "2025-02-01",
+          "amount": 9000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C002-010",
+          "date": "2025-02-02",
+          "amount": -2400,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C002-011",
+          "date": "2025-02-04",
+          "amount": -133.67,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-012",
+          "date": "2025-02-11",
+          "amount": -137.36,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-013",
+          "date": "2025-02-18",
+          "amount": -124.79,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-014",
+          "date": "2025-02-25",
+          "amount": -133.97,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-015",
+          "date": "2025-02-11",
+          "amount": -65.05,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C002-016",
+          "date": "2025-02-21",
+          "amount": -73.9,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C002-017",
+          "date": "2025-03-01",
+          "amount": 9000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C002-018",
+          "date": "2025-03-02",
+          "amount": -2400,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C002-019",
+          "date": "2025-03-04",
+          "amount": -158.14,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-020",
+          "date": "2025-03-11",
+          "amount": -141.89,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-021",
+          "date": "2025-03-18",
+          "amount": -142.21,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-022",
+          "date": "2025-03-25",
+          "amount": -132.57,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-023",
+          "date": "2025-03-11",
+          "amount": -73.35,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C002-024",
+          "date": "2025-03-21",
+          "amount": -106.83,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C002-025",
+          "date": "2025-04-01",
+          "amount": 9000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C002-026",
+          "date": "2025-04-02",
+          "amount": -2400,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C002-027",
+          "date": "2025-04-04",
+          "amount": -158.88,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-028",
+          "date": "2025-04-11",
+          "amount": -156.55,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-029",
+          "date": "2025-04-18",
+          "amount": -130.27,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-030",
+          "date": "2025-04-25",
+          "amount": -163.75,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-031",
+          "date": "2025-04-11",
+          "amount": -68.17,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C002-032",
+          "date": "2025-04-21",
+          "amount": -78.97,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C002-033",
+          "date": "2025-05-01",
+          "amount": 9000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C002-034",
+          "date": "2025-05-02",
+          "amount": -2400,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C002-035",
+          "date": "2025-05-04",
+          "amount": -179.37,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-036",
+          "date": "2025-05-11",
+          "amount": -158.4,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-037",
+          "date": "2025-05-18",
+          "amount": -153.42,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-038",
+          "date": "2025-05-25",
+          "amount": -161.08,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-039",
+          "date": "2025-05-11",
+          "amount": -102.14,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C002-040",
+          "date": "2025-05-21",
+          "amount": -98.8,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C002-041",
+          "date": "2025-06-01",
+          "amount": 9000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C002-042",
+          "date": "2025-06-02",
+          "amount": -2400,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C002-043",
+          "date": "2025-06-04",
+          "amount": -133.74,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-044",
+          "date": "2025-06-11",
+          "amount": -121.93,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-045",
+          "date": "2025-06-18",
+          "amount": -138.93,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-046",
+          "date": "2025-06-25",
+          "amount": -136.06,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C002-047",
+          "date": "2025-06-11",
+          "amount": -70.55,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C002-048",
+          "date": "2025-06-21",
+          "amount": -107.15,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "client_id": "C003",
+      "name": "Priya Raman",
+      "currency": "USD",
+      "as_of": "2025-06-30",
+      "holdings": [
+        {
+          "symbol": "BOND-AGG",
+          "asset_class": "bond",
+          "value": 60000,
+          "diversified": true
+        },
+        {
+          "symbol": "CASH",
+          "asset_class": "cash",
+          "value": -500
+        }
+      ],
+      "transactions": [
+        {
+          "id": "C003-001",
+          "date": "2025-02-01",
+          "amount": 7000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C003-002",
+          "date": "2025-02-02",
+          "amount": -1900,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C003-003",
+          "date": "2025-02-04",
+          "amount": -172.58,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-004",
+          "date": "2025-02-11",
+          "amount": -138.88,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-005",
+          "date": "2025-02-18",
+          "amount": "not-a-number",
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-006",
+          "date": "2025-02-25",
+          "amount": -143.74,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-007",
+          "date": "2025-02-11",
+          "amount": -105.73,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C003-008",
+          "date": "2025-02-21",
+          "amount": -82.94,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C003-009",
+          "date": "2025-03-01",
+          "amount": 7000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C003-010",
+          "amount": -1900,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C003-011",
+          "date": "2025-03-04",
+          "amount": -135.89,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-012",
+          "date": "2025-03-11",
+          "amount": -134.8,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-013",
+          "date": "2025-03-18",
+          "amount": -153.68,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-014",
+          "date": "2025-03-25",
+          "amount": -135.76,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-015",
+          "date": "2025-03-11",
+          "amount": -89.23,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C003-016",
+          "date": "2025-03-21",
+          "amount": -104.89,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C003-017",
+          "date": "2025-04-01",
+          "amount": 7000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C003-018",
+          "date": "2025-04-02",
+          "amount": -1900,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C003-019",
+          "date": "2025-04-04",
+          "amount": -143.96,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-020",
+          "date": "2025-04-11",
+          "amount": -133.16,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-021",
+          "date": "2025-04-18",
+          "amount": -179.85,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-022",
+          "date": "2025-04-25",
+          "amount": -150.57,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-023",
+          "date": "2025-04-11",
+          "amount": -64.55,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C003-024",
+          "date": "2025-04-21",
+          "amount": -62.36,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C003-025",
+          "date": "2025-05-01",
+          "amount": 7000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C003-026",
+          "date": "2025-05-02",
+          "amount": -1900,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C003-027",
+          "date": "2025-05-04",
+          "amount": -126.58,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-028",
+          "date": "2025-05-11",
+          "amount": -157.65,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-029",
+          "date": "2025-05-18",
+          "amount": -167.52,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-030",
+          "date": "2025-05-25",
+          "amount": -145.33,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-031",
+          "date": "2025-05-11",
+          "amount": -63.18,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C003-032",
+          "date": "2025-05-21",
+          "amount": -79.08,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C003-033",
+          "date": "2025-06-01",
+          "amount": 7000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C003-034",
+          "date": "2025-06-02",
+          "amount": -1900,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C003-035",
+          "date": "2025-06-04",
+          "amount": -179.77,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-036",
+          "date": "2025-06-11",
+          "amount": -151.75,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-037",
+          "date": "2025-06-18",
+          "amount": -178.26,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-038",
+          "date": "2025-06-25",
+          "amount": -171.65,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C003-039",
+          "date": "2025-06-11",
+          "amount": -60.57,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C003-040",
+          "date": "2025-06-21",
+          "amount": -96.04,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C003-001",
+          "date": "2025-02-01",
+          "amount": 7000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C003-042",
+          "date": "2025-07-15",
+          "amount": -150,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "client_id": "C004",
+      "name": "Tom Becker",
+      "currency": "USD",
+      "as_of": "2025-06-30",
+      "holdings": [
+        {
+          "symbol": "US-EQ",
+          "asset_class": "equity",
+          "value": 30000,
+          "diversified": true
+        },
+        {
+          "symbol": "GLOBAL-EQ",
+          "asset_class": "equity",
+          "value": 30000,
+          "diversified": true
+        },
+        {
+          "symbol": "BOND-AGG",
+          "asset_class": "bond",
+          "value": 30000,
+          "diversified": true
+        },
+        {
+          "symbol": "CASH",
+          "asset_class": "cash",
+          "value": 60000
+        }
+      ],
+      "transactions": [
+        {
+          "id": "C004-001",
+          "date": "2025-06-16",
+          "amount": 150000,
+          "category": "transfer",
+          "description": "Opening deposit",
+          "country": "US"
+        },
+        {
+          "id": "C004-002",
+          "date": "2025-06-20",
+          "amount": -85,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        }
+      ]
+    },
+    {
+      "client_id": "C005",
+      "name": "Elena Duarte",
+      "currency": "USD",
+      "as_of": "2025-06-30",
+      "holdings": [
+        {
+          "symbol": "BOND-AGG",
+          "asset_class": "bond",
+          "value": 20000,
+          "diversified": true
+        },
+        {
+          "symbol": "BOND-GOV",
+          "asset_class": "bond",
+          "value": 20000,
+          "diversified": true
+        },
+        {
+          "symbol": "BOND-CORP",
+          "asset_class": "bond",
+          "value": 17000,
+          "diversified": true
+        },
+        {
+          "symbol": "US-EQ",
+          "asset_class": "equity",
+          "value": 20000,
+          "diversified": true
+        },
+        {
+          "symbol": "CASH",
+          "asset_class": "cash",
+          "value": 3500
+        }
+      ],
+      "transactions": [
+        {
+          "id": "C005-001",
+          "date": "2025-01-01",
+          "amount": 6000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C005-002",
+          "date": "2025-01-02",
+          "amount": -2600,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C005-003",
+          "date": "2025-01-04",
+          "amount": -160.9,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-004",
+          "date": "2025-01-11",
+          "amount": -152.22,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-005",
+          "date": "2025-01-18",
+          "amount": -136.01,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-006",
+          "date": "2025-01-25",
+          "amount": -158.46,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-007",
+          "date": "2025-01-11",
+          "amount": -65.58,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C005-008",
+          "date": "2025-01-21",
+          "amount": -81.74,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C005-009",
+          "date": "2025-02-01",
+          "amount": 6000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C005-010",
+          "date": "2025-02-02",
+          "amount": -2600,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C005-011",
+          "date": "2025-02-04",
+          "amount": -147.22,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-012",
+          "date": "2025-02-11",
+          "amount": -177.23,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-013",
+          "date": "2025-02-18",
+          "amount": -172.55,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-014",
+          "date": "2025-02-25",
+          "amount": -135.8,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-015",
+          "date": "2025-02-11",
+          "amount": -85.03,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C005-016",
+          "date": "2025-02-21",
+          "amount": -68.93,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C005-017",
+          "date": "2025-03-01",
+          "amount": 6000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C005-018",
+          "date": "2025-03-02",
+          "amount": -2600,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C005-019",
+          "date": "2025-03-04",
+          "amount": -174.76,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-020",
+          "date": "2025-03-11",
+          "amount": -172.23,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-021",
+          "date": "2025-03-18",
+          "amount": -137.91,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-022",
+          "date": "2025-03-25",
+          "amount": -158.34,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-023",
+          "date": "2025-03-11",
+          "amount": -90.45,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C005-024",
+          "date": "2025-03-21",
+          "amount": -67.64,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C005-025",
+          "date": "2025-04-01",
+          "amount": 6000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C005-026",
+          "date": "2025-04-02",
+          "amount": -2600,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C005-027",
+          "date": "2025-04-04",
+          "amount": -165.75,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-028",
+          "date": "2025-04-11",
+          "amount": -152.36,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-029",
+          "date": "2025-04-18",
+          "amount": -166.72,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-030",
+          "date": "2025-04-25",
+          "amount": -151.82,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-031",
+          "date": "2025-04-11",
+          "amount": -60.03,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C005-032",
+          "date": "2025-04-21",
+          "amount": -76.21,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C005-033",
+          "date": "2025-05-01",
+          "amount": 6000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C005-034",
+          "date": "2025-05-02",
+          "amount": -2600,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C005-035",
+          "date": "2025-05-04",
+          "amount": -121.17,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-036",
+          "date": "2025-05-11",
+          "amount": -175.75,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-037",
+          "date": "2025-05-18",
+          "amount": -172.72,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-038",
+          "date": "2025-05-25",
+          "amount": -169.9,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-039",
+          "date": "2025-05-11",
+          "amount": -75.38,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C005-040",
+          "date": "2025-05-21",
+          "amount": -62.9,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C005-041",
+          "date": "2025-06-01",
+          "amount": 6000,
+          "category": "salary",
+          "description": "Employer payroll",
+          "country": "US"
+        },
+        {
+          "id": "C005-042",
+          "date": "2025-06-02",
+          "amount": -2600,
+          "category": "housing",
+          "description": "Rent",
+          "country": "US"
+        },
+        {
+          "id": "C005-043",
+          "date": "2025-06-04",
+          "amount": -172.68,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-044",
+          "date": "2025-06-11",
+          "amount": -176.82,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-045",
+          "date": "2025-06-18",
+          "amount": -125.14,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-046",
+          "date": "2025-06-25",
+          "amount": -149.16,
+          "category": "groceries",
+          "description": "Fresh Market",
+          "country": "US"
+        },
+        {
+          "id": "C005-047",
+          "date": "2025-06-11",
+          "amount": -63.46,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C005-048",
+          "date": "2025-06-21",
+          "amount": -98.03,
+          "category": "dining",
+          "description": "Corner Bistro",
+          "country": "US"
+        },
+        {
+          "id": "C005-049",
+          "date": "2025-06-07",
+          "amount": -1450,
+          "category": "home improvement",
+          "description": "Kitchen contractor, stage 7",
+          "country": "US"
+        },
+        {
+          "id": "C005-050",
+          "date": "2025-06-14",
+          "amount": -1600,
+          "category": "home improvement",
+          "description": "Kitchen contractor, stage 14",
+          "country": "US"
+        },
+        {
+          "id": "C005-051",
+          "date": "2025-06-22",
+          "amount": -1500,
+          "category": "home improvement",
+          "description": "Kitchen contractor, stage 22",
+          "country": "US"
+        }
+      ]
+    }
+  ]
+}

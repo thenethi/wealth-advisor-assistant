@@ -1,0 +1,40 @@
+{
+  "profiles": [
+    {
+      "client_id": "C001",
+      "risk_profile": "moderate",
+      "home_country": "US",
+      "goals": [
+        "Retire at 60"
+      ],
+      "last_contact": "2024-11-04"
+    },
+    {
+      "client_id": "C002",
+      "risk_profile": "moderate",
+      "home_country": "US",
+      "goals": [
+        "Buy a home"
+      ],
+      "last_contact": "2025-05-12"
+    },
+    {
+      "client_id": "C004",
+      "risk_profile": "moderate",
+      "home_country": "US",
+      "goals": [
+        "Build long-term savings"
+      ],
+      "last_contact": "2025-06-16"
+    },
+    {
+      "client_id": "C005",
+      "risk_profile": "conservative",
+      "home_country": "US",
+      "goals": [
+        "Preserve capital"
+      ],
+      "last_contact": "2025-04-02"
+    }
+  ]
+}
